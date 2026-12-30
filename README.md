@@ -63,7 +63,7 @@ Main Features:
 •	Prediction Comparison: Compare predictions from different image-framing approaches and indicate uncertainty when they disagree.
 •	Training Results: View the model architecture, sample images, training curves, and confusion matrix.
 ## 8. Project Structure
-FashionMNIST-CNN-Classificatio/
+'''FashionMNIST-CNN-Classificatio/
 │
 ├── models/
 │   └── fashion_mnist_cnn.keras
@@ -82,7 +82,7 @@ FashionMNIST-CNN-Classificatio/
 ├── app.py
 ├── requirements.txt
 ├── README.md
-└── .gitignore
+└── .gitignore '''
 ## 9. Installation and Setup
 Step 1: Clone the Repository
 git clone https://github.com/akiclementine2020-droid/FashionMNIST-CNN-Classificatio.git
