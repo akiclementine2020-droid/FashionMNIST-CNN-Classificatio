@@ -140,10 +140,6 @@ FashionMNIST-CNN-Classificatio/
 
 Follow these steps to set up the project locally.
 
-## 8. Installation and Setup
-
-Follow these steps to set up the project locally.
-
 ### Step 1: Clone the Repository
 
 ```bash
