@@ -140,6 +140,10 @@ FashionMNIST-CNN-Classificatio/
 
 Follow these steps to set up the project locally.
 
+## 8. Installation and Setup
+
+Follow these steps to set up the project locally.
+
 ### Step 1: Clone the Repository
 
 ```bash
@@ -158,9 +162,10 @@ cd FashionMNIST-CNN-Classificatio
 pip install -r requirements.txt
 ```
 
+
 ## 9. Running the Application
 
-Run the following command in your terminal:
+To launch the Gradio web application, run:
 
 ```bash
 python app.py
@@ -168,7 +173,7 @@ python app.py
 
 After launching, open the local Gradio URL displayed in the terminal to access the application.
 
-Users can then upload an image or capture one using a webcam to obtain a predicted fashion category.
+Users can upload a clothing image or capture one using a webcam to obtain a predicted fashion category.
 
 ## 10. Technologies Used
 
